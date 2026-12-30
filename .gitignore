@@ -1,0 +1,5 @@
+需求记录.md
+*.log
+check/
+*.cjs
+*.ps1
